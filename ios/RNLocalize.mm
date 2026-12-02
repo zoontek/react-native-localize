@@ -148,6 +148,14 @@ RCT_EXPORT_MODULE();
 }
 
 - (NSString *)getTemperatureUnitImpl {
+  // Settings > General > Language & Region > Temperature
+  NSString *temperatureUnit = [[NSUserDefaults standardUserDefaults] stringForKey:@"AppleTemperatureUnit"];
+
+  if ([temperatureUnit isEqualToString:@"Celsius"])
+    return @"celsius";
+  if ([temperatureUnit isEqualToString:@"Fahrenheit"])
+    return @"fahrenheit";
+
   NSLocale *currentLocale = [NSLocale currentLocale];
   NSMeasurementFormatter *formatter = [NSMeasurementFormatter new];
 
