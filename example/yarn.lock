@@ -4575,8 +4575,7 @@ react-is@^18.0.0:
   integrity sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==
 
 "react-native-localize@link:..":
-  version "0.0.0"
-  uid ""
+  version "3.8.0"
 
 react-native-safe-area-context@5.11.1:
   version "5.11.1"
